@@ -32,8 +32,8 @@ export default function GetInvolved({
     <section aria-labelledby="get-involved-title" className="pt-16">
       <div className="bg-primary-dark relative">
         <LazyImage
-          src="/images/protest-a2.webp"
-          alt="Women protesting for human rights."
+          src="/images/nebula/gallery-2.png"
+          alt="Advanced space technology and orbital systems."
           className="absolute inset-0 size-full object-cover opacity-25! blur-[2px]"
         />
 
@@ -51,8 +51,8 @@ export default function GetInvolved({
               </ButtonLink>
             </div>
             <LazyImage
-              src={img?.src || "/images/hands-up.webp"}
-              alt={img?.alt || "Volunteers supporting social equality programs"}
+              src={img?.src || "/images/nebula/about.png"}
+              alt={img?.alt || "Nebula Dynamics Mission Control and research facility"}
               className="absolute top-0 size-full object-cover -z-10"
             />
           </div>

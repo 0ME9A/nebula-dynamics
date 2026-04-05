@@ -19,26 +19,26 @@ export default function index() {
       </div>
       <OurCoreValues />
       <InfoSection
-        title={"Our Promise"}
+        title={"Mission Commitment"}
         desc={
           <>
-            <p>
-              Hands Of Faith Foundation continues to work tirelessly towards
-              spreading awareness, protecting human rights, and empowering every
-              person to live with dignity and hope.
+            <p className="text-light/70 text-lg">
+              Nebula Dynamics continues to work tirelessly towards
+              advancing orbital technology, securing planetary interests, and 
+              empowering humanity to live with curiosity and hope across the stars.
             </p>
-            <blockquote className="italic font-semibold font-title text-lg max-w-xl">
-              "Together, we are shaping a society where faith becomes strength,
-              and humanity becomes our shared purpose."
+            <blockquote className="italic font-title text-accent-dark text-xl max-w-xl mt-8">
+              "Together, we are architecting a future where exploration 
+              becomes our shared purpose."
             </blockquote>
           </>
         }
         card={{
-          title: "Our work is guided by a simple but powerful idea —",
-          desc: "We combine grassroots action with education, advocacy, and collaboration to ensure that every individual knows their rights and can stand up for themselves and others.",
+          title: "Our mission is guided by a singular, powerful vision —",
+          desc: "We combine orbital engineering with quantum security and lunar logistics to ensure that humanity can expand safely and prosperously across the solar system.",
           extra: (
-            <blockquote className="italic font-title font-semibold text-lg">
-              "Change begins with awareness, and awareness begins with faith."
+            <blockquote className="italic font-title text-accent-dark text-xl mt-6">
+              "Expansion begins with innovation, and innovation begins with vision."
             </blockquote>
           ),
         }}

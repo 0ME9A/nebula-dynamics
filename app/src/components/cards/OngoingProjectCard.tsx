@@ -16,9 +16,7 @@ export default function OngoingProjectCard({
 }: TProps) {
   return (
     <Link to={`/updates/${data.slug}`} className="block">
-      <article
-        className={`p-4 bs border-dark/20 bg-white flex gap-4 items-center ${className || ""}`}
-      >
+      <article className={`p-4 bs flex gap-4 items-center ${className || ""}`}>
         <figure className="relative w-20 aspect-square overflow-hidden shrink-0">
           <LazyImage
             src={data.img.src}

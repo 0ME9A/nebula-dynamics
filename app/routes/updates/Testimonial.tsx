@@ -9,23 +9,30 @@ export default function Testimonial() {
     <Container>
       <SectionHeader
         title={{
-          content: "Voices of Change",
+          content: "Alliance Intelligence",
         }}
         desc={{
           content: (
-            <p>
-              Hear from the individuals, volunteers, and partners whose lives
-              and communities have been touched by our work. Their experiences
-              reflect the impact of awareness, empowerment, and collective
-              action.
+            <p className="text-light/70">
+              Direct uplink feedback from our Launchpad Partners, Mission Crew,
+              and strategic allies. These tactical reports reflect the
+              measurable impact of our orbital operations and collaborative
+              excellence.
             </p>
           ),
         }}
       />
-      <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-8">
-        <BigTestimonialCard data={testimonials[0]} className="md:col-span-2" />
-        {testimonials.slice(1).map((item) => (
-          <TestimonialCard key={item.id} data={item} />
+      <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 gap-8">
+        <BigTestimonialCard
+          data={testimonials[0]}
+          className="md:col-span-2 rounded-none!"
+        />
+        {testimonials.slice(1, 5).map((item) => (
+          <TestimonialCard
+            key={item.id}
+            data={item}
+            className="rounded-none!"
+          />
         ))}
       </div>
     </Container>

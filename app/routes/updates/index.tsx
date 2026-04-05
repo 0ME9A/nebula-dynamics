@@ -16,37 +16,36 @@ export function meta({}: Route.MetaArgs) {
 export default function index() {
   return (
     <Main>
-      <div className="bg-light">
-        <Hero />
-        <RecentActivitiesCampaigns />
-        <Divider />
-        <UpcomingEvents />
-      </div>
+      <Hero />
+      <RecentActivitiesCampaigns />
+      <Divider />
+      <UpcomingEvents />
+      <Divider />
       <Testimonial />
       <InfoSection
-        title={"Contribute or Collaborate"}
+        title={"Collaborate on the Future"}
         desc={
-          <>
-            <p>
-              Want to be part of our upcoming programs? Join as a volunteer,
-              partner, or donor and make a lasting impact in your community.
+          <div className="">
+            <p className="opacity-75">
+              Want to be part of our upcoming missions? Join as a cadet,
+              strategic partner, or ESG ally and contribute to human expansion.
             </p>
-            <div className="mt-4 flex gap-4 flex-wrap items-center">
-              <ButtonLink to={"/get-involved/volunteer#join-us"}>
-                Join as a Volunteer
+            <div className="mt-8 flex gap-4 flex-wrap items-center">
+              <ButtonLink to={"/collaboration/internship"}>
+                Apply for Cadet Program
               </ButtonLink>
-              <ButtonLink to={"/donate"} variant="outline">
-                Donate Now
+              <ButtonLink to={"/collaboration/ventures"} variant="outline">
+                Explore Ventures
               </ButtonLink>
             </div>
-          </>
+          </div>
         }
         card={{
-          title: "Our Collaboration Approach",
-          desc: "We believe in long-term, mutually beneficial relationships that focus on impact, accountability, and inclusion. Our partnerships are structured around measurable goals, transparent reporting, and community participation.",
+          title: "Our Alliance Approach",
+          desc: "We believe in long-term, mutually beneficial relationships that focus on innovation, security, and global expansion. Our partnerships are structured around measurable mission goals, transparent telemetry, and planetary participation.",
           extra: (
-            <blockquote className="italic font-title font-semibold text-lg">
-              "Every collaboration is a step closer to justice for all."
+            <blockquote className="italic font-title text-xl text-accent-dark mt-4">
+              "Every collaboration is a step closer to the stars for all."
             </blockquote>
           ),
         }}

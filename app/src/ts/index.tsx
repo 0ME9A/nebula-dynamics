@@ -66,8 +66,8 @@ export type TCompanyInfo = {
       close: string[];
     };
   };
-  fcra: string;
-  cin: string;
+  registryId: string;
+  ventureCode: string;
   copyRights: string;
 };
 

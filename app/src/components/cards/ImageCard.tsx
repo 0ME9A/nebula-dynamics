@@ -14,8 +14,8 @@ type TProps = {
 
 export default function ImageCard({ data, className, children }: TProps) {
   return (
-    <article className={`flex gap-4 bg-white p-4 ${className || ""}`}>
-      <figure className="max-w-[100px] aspect-square shrink-0">
+    <article className={`flex gap-4 bg-accent-dark p-4 ${className || ""}`}>
+      <figure className="max-w-[150px] aspect-square shrink-0">
         <LazyImage
           src={data.img.src}
           alt={data.img.alt}
@@ -25,11 +25,11 @@ export default function ImageCard({ data, className, children }: TProps) {
       </figure>
 
       <div className="flex flex-col justify-center">
-        <h3 className="text-lg font-title font-semibold text-dark">
+        <h3 className="text-lg font-title font-semibold text-white">
           {data.title}
         </h3>
         {data.desc && (
-          <p className="text-sm text-dark max-w-md">{data.desc}</p>
+          <p className="text-sm text-light max-w-md">{data.desc}</p>
         )}
         {children && children}
       </div>

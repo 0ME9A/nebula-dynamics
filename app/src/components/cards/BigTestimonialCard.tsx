@@ -23,8 +23,8 @@ export default function BigTestimonialCard({ data, className }: TProps) {
           className="size-14 object-cover"
         />
         <figcaption>
-          <p className="text-black font-medium">{data.name}</p>
-          <p className="text-xs">{data.role}</p>
+          <p className="font-medium">{data.name}</p>
+          <p className="text-xs opacity-75">{data.role}</p>
         </figcaption>
       </div>
     </figure>

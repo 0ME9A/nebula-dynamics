@@ -15,7 +15,7 @@ export default function ButtonLink({
   children,
   className,
   variant = "fill",
-  color = "primary",
+  color = "accent",
   icon = true,
   disabled = false,
   ...rest

@@ -13,9 +13,9 @@ type TProps = {
 export default function BigBlogCard({ data, linkLabel, className }: TProps) {
   return (
     <article
-      className={`p-4 bg-light bs group grid grid-cols-12 gap-4 md:gap-8 ${className || ""}`}
+      className={`p-4 group grid grid-cols-12   gap-8 bs ${className || ""}`}
     >
-      <figure className="overflow-hidden bg-primary/10 w-full aspect-video sm:h-full sm:max-w-[400px] relative col-span-full sm:col-span-4">
+      <figure className="overflow-hidden w-full aspect-video sm:h-full sm:max-w-[400px] relative col-span-full sm:col-span-4 bg-accent-dark">
         <LazyImage
           src={data.img.src}
           alt={data.img.alt}
@@ -26,7 +26,7 @@ export default function BigBlogCard({ data, linkLabel, className }: TProps) {
 
       <div className="col-span-full sm:col-span-8">
         <div className="space-y-3">
-          <h3 className="text-lg font-title font-semibold text-dark">
+          <h3 className="text-lg font-title font-semibold text-accent">
             {data.title}
           </h3>
           <div className="text-sm flex items-center gap-x-6 flex-wrap">
@@ -40,7 +40,9 @@ export default function BigBlogCard({ data, linkLabel, className }: TProps) {
             </div>
           </div>
 
-          <p className="line-clamp-3 text-sm max-w-xl">{data.excerpt}</p>
+          <p className="line-clamp-3 text-sm max-w-xl opacity-75">
+            {data.excerpt}
+          </p>
         </div>
 
         <ButtonLink to={`/updates/${data.slug}`} className="mt-4">

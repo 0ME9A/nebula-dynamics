@@ -4,19 +4,19 @@ import Container from "~/src/components/Container";
 const data = [
   {
     id: "a1",
-    text: "Promoting human rights education in urban and rural areas.",
+    text: "Building the high-speed quantum backbone for the solar system.",
   },
   {
     id: "a2",
-    text: "Providing legal awareness and advocacy support to vulnerable communities.",
+    text: "Identifying and deflecting near-Earth threats with the Aegis protocol.",
   },
   {
     id: "a3",
-    text: "Encouraging youth and women leadership in social reform.",
+    text: "Designing sustainable modular living environments for zero-G.",
   },
   {
     id: "a4",
-    text: "Building inclusive networks of change-makers and volunteers.",
+    text: "Pushing the boundaries of light-speed travel and communication.",
   },
 ];
 
@@ -30,26 +30,28 @@ export default function WhatWeStandFor() {
           }}
           desc={{
             content: (
-              <p>
-                Hands Of Faith Foundation believes that faith in humanity is the
-                strongest force for change. We aim to create an environment
-                where justice is accessible, dignity is respected, and every
-                individual feels empowered to live freely and fearlessly.
+              <p className="text-light/70 text-lg">
+                Nebula Dynamics believes that curiosity is the strongest force
+                for change. We aim to create a future where space is accessible,
+                orbits are secured, and every individual feels empowered to
+                explore the stars.
               </p>
             ),
           }}
           align="l"
           className="mx-0!"
         />
-        <p className="mt-2 font-semibold">Our efforts are focused on:</p>
+        <p className="mt-8 font-black uppercase tracking-widest text-accent-dark text-xs italic">
+          Our efforts are focused on:
+        </p>
       </div>
-      <div className="h-full grid grid-cols-2 gap-4 md:gap-8">
+      <div className="h-full grid grid-cols-2   gap-8">
         {data.map((item) => (
           <div
             key={item.id}
-            className="p-4 lg:p-8 aspect-square flex items-center justify-center bs bg-light"
+            className="p-8 aspect-square flex items-center justify-center bg-white/5 border border-white/5 hover:border-accent/30 transition-all font-bold italic text-white/80"
           >
-            <p>{item.text}</p>
+            <p className="text-center">{item.text}</p>
           </div>
         ))}
       </div>

@@ -5,7 +5,7 @@ import Container from "~/src/components/Container";
 
 export default function BoardOfDirectors() {
   return (
-    <Container id="crew-manifest" className="py-24! lg:py-32! scroll-mt-32">
+    <Container id="crew-manifest">
       <SectionHeader
         title={{
           content: "The Command Council",

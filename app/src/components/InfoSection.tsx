@@ -9,7 +9,7 @@ interface InfoSectionProps {
   title: string;
   desc?: React.ReactNode;
   className?: string;
-  card: {
+  card?: {
     title: string;
     desc: string;
     extra?: ReactNode;
@@ -27,19 +27,21 @@ export default function InfoSection({
   className,
 }: InfoSectionProps) {
   return (
-    <div className="bg-light mt-32">
-      <div className="border-y border-transparent">
-        <OverlayCard
-          data={{
-            title: card.title,
-            desc: card.desc,
-            img: card.img,
-          }}
-          className="-mt-16"
-        >
-          {card.extra && card.extra}
-        </OverlayCard>
-      </div>
+    <div className="mt-32">
+      {card && (
+        <div className="border-y border-transparent">
+          <OverlayCard
+            data={{
+              title: card.title,
+              desc: card.desc,
+              img: card.img,
+            }}
+            className="-mt-16"
+          >
+            {card.extra && card.extra}
+          </OverlayCard>
+        </div>
+      )}
       <Container className={className || ""}>
         <SectionHeader
           title={{ content: title }}
@@ -50,12 +52,12 @@ export default function InfoSection({
 
         <Divider className="p-0!" />
 
-        <ul className="grid md:grid-cols-2 lg:grid-cols-4 gap-4 flex-wrap text-sm">
+        <ul className="grid md:grid-cols-2 xl:grid-cols-4 gap-2 flex-wrap text-sm">
           <li>
-            <strong>CIN:</strong> {companyInfo.cin}
+            <strong>Registry ID:</strong> {companyInfo.registryId}
           </li>
           <li>
-            <strong>FCRA:</strong> {companyInfo.fcra}
+            <strong>Venture Code:</strong> {companyInfo.ventureCode}
           </li>
           <li>
             <strong>Email:</strong> {companyInfo.email.primary}

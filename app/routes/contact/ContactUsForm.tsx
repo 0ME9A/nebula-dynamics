@@ -131,7 +131,7 @@ export default function ContactUsForm({ id, className }: TProps) {
 
       <button
         type="submit"
-        className="transition-all group flex items-center justify-center gap-2 cursor-pointer p-4 px-6 bg-accent text-white font-bold uppercase tracking-[0.2em] text-xs w-full shadow-[0_0_20px_rgba(6,182,212,0.3)] hover:shadow-[0_0_40px_rgba(6,182,212,0.5)] rounded-lg disabled:opacity-50 disabled:cursor-not-allowed"
+        className="transition-all group flex items-center justify-center gap-2 cursor-pointer p-4 px-6 bg-accent text-white font-bold uppercase tracking-[0.2em] text-xs w-full shadow-[0_0_20px_rgba(6,182,212,0.3)] hover:shadow-[0_0_40px_rgba(6,182,212,0.5)] disabled:opacity-50 disabled:cursor-not-allowed"
         disabled={submitting}
       >
         {submitting ? "Transmitting..." : "Establish Uplink"}

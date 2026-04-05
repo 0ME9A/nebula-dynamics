@@ -33,7 +33,7 @@ export const data = [
 
 export default function OurWorkAction() {
   return (
-    <Container className="grid md:grid-cols-1 gap-4 md:gap-8 pt-0! max-w-4xl mx-auto">
+    <Container className="grid md:grid-cols-1   gap-8 pt-0! max-w-4xl mx-auto">
       <div className="space-y-8">
         <SectionHeader
           title={{
@@ -53,7 +53,7 @@ export default function OurWorkAction() {
             ),
           }}
         />
-        <div className="grid grid-cols-2 gap-4 md:gap-8">
+        <div className="grid grid-cols-2   gap-8">
           {data.map((item) => (
             <IconCard_v2
               key={item.id}
@@ -62,9 +62,9 @@ export default function OurWorkAction() {
             />
           ))}
         </div>
-        <p className="p-4 bg-accent/20 border border-accent/30 text-accent font-medium text-center rounded-xl backdrop-blur-xl">
-          Each mission is engineered to create long-term technological security and
-          collective expansion.
+        <p className="p-4 bg-accent/20 border border-accent/30 text-accent font-medium text-center backdrop-blur-xl">
+          Each mission is engineered to create long-term technological security
+          and collective expansion.
         </p>
       </div>
     </Container>

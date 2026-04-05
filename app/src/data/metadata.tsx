@@ -211,15 +211,10 @@ export const metadata = {
         name: "twitter:title",
         content: "Mission Crew – Nebula Dynamics",
       },
-      {
-        name: "twitter:description",
-        content:
-          "Meet the committed team of changemakers working behind every mission at Nebula Dynamics.",
-      },
       { name: "twitter:image", content: BASE_URL + "/og/og-image.jpg" },
     ];
   },
-  impact: () => {
+  portfolio: () => {
     return [
       {
         title:
@@ -248,7 +243,7 @@ export const metadata = {
           "See the measurable results of Nebula Dynamics' missions and orbital contributions.",
       },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: BASE_URL + "/impact" },
+      { property: "og:url", content: BASE_URL + "/portfolio" },
       { property: "og:image", content: BASE_URL + "/og/og-image.jpg" },
 
       // Twitter Card
@@ -265,7 +260,7 @@ export const metadata = {
       { name: "twitter:image", content: BASE_URL + "/og/og-image.jpg" },
     ];
   },
-  programs: () => {
+  services: () => {
     return [
       {
         title:
@@ -294,7 +289,7 @@ export const metadata = {
           "Discover the core missions designed by Nebula Dynamics to support celestial infrastructure and planetary security.",
       },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: BASE_URL + "/programs" },
+      { property: "og:url", content: BASE_URL + "/services" },
       { property: "og:image", content: BASE_URL + "/og/og-image.jpg" },
 
       // Twitter Card
@@ -311,7 +306,7 @@ export const metadata = {
       { name: "twitter:image", content: BASE_URL + "/og/og-image.jpg" },
     ];
   },
-  legalAwareness: () => {
+  quantumInfrastructure: () => {
     return [
       {
         title:
@@ -342,7 +337,7 @@ export const metadata = {
       { property: "og:type", content: "website" },
       {
         property: "og:url",
-        content: BASE_URL + "/programs/orbital-cleanup",
+        content: BASE_URL + "/services/quantum-infrastructure",
       },
       { property: "og:image", content: BASE_URL + "/og/og-image.jpg" },
 
@@ -360,7 +355,7 @@ export const metadata = {
       { name: "twitter:image", content: BASE_URL + "/og/og-image.jpg" },
     ];
   },
-  humanRightsAwareness: () => {
+  orbitalHabitats: () => {
     return [
       {
         title:
@@ -391,7 +386,7 @@ export const metadata = {
       { property: "og:type", content: "website" },
       {
         property: "og:url",
-        content: BASE_URL + "/programs/satellite-comms",
+        content: BASE_URL + "/services/orbital-habitats",
       },
       { property: "og:image", content: BASE_URL + "/og/og-image.jpg" },
 
@@ -409,7 +404,7 @@ export const metadata = {
       { name: "twitter:image", content: BASE_URL + "/og/og-image.jpg" },
     ];
   },
-  womenEmpowerment: () => {
+  deepSpaceLogistics: () => {
     return [
       {
         title:
@@ -440,7 +435,7 @@ export const metadata = {
       { property: "og:type", content: "website" },
       {
         property: "og:url",
-        content: BASE_URL + "/programs/quantum-research",
+        content: BASE_URL + "/services/deep-space-logistics",
       },
       { property: "og:image", content: BASE_URL + "/og/og-image.jpg" },
 
@@ -458,7 +453,7 @@ export const metadata = {
       { name: "twitter:image", content: BASE_URL + "/og/og-image.jpg" },
     ];
   },
-  youthForJustice: () => {
+  asteroidMining: () => {
     return [
       {
         title:
@@ -489,7 +484,7 @@ export const metadata = {
       { property: "og:type", content: "website" },
       {
         property: "og:url",
-        content: BASE_URL + "/programs/lunar-mining",
+        content: BASE_URL + "/services/asteroid-mining",
       },
       { property: "og:image", content: BASE_URL + "/og/og-image.jpg" },
 
@@ -507,11 +502,11 @@ export const metadata = {
       { name: "twitter:image", content: BASE_URL + "/og/og-image.jpg" },
     ];
   },
-  communityOutreach: () => {
+  stellarEnergy: () => {
     return [
       {
         title:
-          "Planetary Defense – Nebula Dynamics | Protecting Oure Blue Oasis",
+          "Planetary Defense – Nebula Dynamics | Protecting Our Blue Oasis",
       },
       {
         name: "description",
@@ -538,7 +533,7 @@ export const metadata = {
       { property: "og:type", content: "website" },
       {
         property: "og:url",
-        content: BASE_URL + "/programs/planetary-defense",
+        content: BASE_URL + "/services/stellar-energy",
       },
       { property: "og:image", content: BASE_URL + "/og/og-image.jpg" },
 
@@ -556,7 +551,7 @@ export const metadata = {
       { name: "twitter:image", content: BASE_URL + "/og/og-image.jpg" },
     ];
   },
-  legalAidAndAdvocacy: () => {
+  galacticCompliance: () => {
     return [
       {
         title:
@@ -587,7 +582,7 @@ export const metadata = {
       { property: "og:type", content: "website" },
       {
         property: "og:url",
-        content: BASE_URL + "/programs/space-habitats",
+        content: BASE_URL + "/services/galactic-compliance",
       },
       { property: "og:image", content: BASE_URL + "/og/og-image.jpg" },
 
@@ -605,7 +600,7 @@ export const metadata = {
       { name: "twitter:image", content: BASE_URL + "/og/og-image.jpg" },
     ];
   },
-  volunteer: () => {
+  ventures: () => {
     return [
       {
         title:
@@ -636,7 +631,7 @@ export const metadata = {
       { property: "og:type", content: "website" },
       {
         property: "og:url",
-        content: BASE_URL + "/get-involved/join-crew",
+        content: BASE_URL + "/collaboration/ventures",
       },
       { property: "og:image", content: BASE_URL + "/og/og-image.jpg" },
 
@@ -654,7 +649,7 @@ export const metadata = {
       { name: "twitter:image", content: BASE_URL + "/og/og-image.jpg" },
     ];
   },
-  partnerWithUs: () => {
+  subsidiaries: () => {
     return [
       {
         title:
@@ -685,7 +680,7 @@ export const metadata = {
       { property: "og:type", content: "website" },
       {
         property: "og:url",
-        content: BASE_URL + "/get-involved/partner-with-us",
+        content: BASE_URL + "/collaboration/subsidiaries",
       },
       { property: "og:image", content: BASE_URL + "/og/og-image.jpg" },
 
@@ -734,7 +729,7 @@ export const metadata = {
       { property: "og:type", content: "website" },
       {
         property: "og:url",
-        content: BASE_URL + "/get-involved/cadet-program",
+        content: BASE_URL + "/collaboration/internship",
       },
       { property: "og:image", content: BASE_URL + "/og/og-image.jpg" },
 
@@ -752,7 +747,7 @@ export const metadata = {
       { name: "twitter:image", content: BASE_URL + "/og/og-image.jpg" },
     ];
   },
-  csrCollaboration: () => {
+  strategicPartnerships: () => {
     return [
       {
         title:
@@ -783,7 +778,7 @@ export const metadata = {
       { property: "og:type", content: "website" },
       {
         property: "og:url",
-        content: BASE_URL + "/get-involved/astra-ethics",
+        content: BASE_URL + "/collaboration/strategic-partnerships",
       },
       { property: "og:image", content: BASE_URL + "/og/og-image.jpg" },
 
@@ -801,4 +796,184 @@ export const metadata = {
       { name: "twitter:image", content: BASE_URL + "/og/og-image.jpg" },
     ];
   },
-}
+  contact: () => {
+    return [
+      {
+        title: "Mission Control – Nebula Dynamics | Establishing Your Uplink",
+      },
+      {
+        name: "description",
+        content:
+          "Establish a secure uplink with Nebula Dynamics Mission Control. Whether you're a potential crew member, partner, or investor, we're ready to process your transmission.",
+      },
+      {
+        name: "keywords",
+        content:
+          "contact Nebula Dynamics, Mission Control, space agency contact, aerospace inquiries, satellite support, orbital partnerships",
+      },
+      { name: "author", content: "Nebula Dynamics Corp." },
+      { property: "og:title", content: "Mission Control – Nebula Dynamics" },
+      { property: "og:url", content: BASE_URL + "/contact" },
+      { name: "twitter:title", content: "Mission Control – Nebula Dynamics" },
+    ];
+  },
+  updates: () => {
+    return [
+      {
+        title: "Mission Intelligence – Nebula Dynamics | Latest Orbital News",
+      },
+      {
+        name: "description",
+        content:
+          "Stay updated with the latest mission logs, launch schedules, and technical updates from Nebula Dynamics. Discover the future of space civilization as it happens.",
+      },
+      {
+        name: "keywords",
+        content:
+          "space news, mission logs, launch schedule, orbital updates, aerospace news, Nebula Dynamics updates, interstellar reports",
+      },
+      { name: "author", content: "Nebula Dynamics Corp." },
+
+      // Open Graph
+      {
+        property: "og:title",
+        content: "Mission Intelligence – Nebula Dynamics",
+      },
+      {
+        property: "og:description",
+        content:
+          "Explore the latest mission logs and technical advancements from the Nebula Dynamics command center.",
+      },
+      { property: "og:type", content: "website" },
+      { property: "og:url", content: BASE_URL + "/updates" },
+      { property: "og:image", content: BASE_URL + "/og/og-image.jpg" },
+
+      // Twitter Card
+      { name: "twitter:card", content: "summary_large_image" },
+      {
+        name: "twitter:title",
+        content: "Mission Intelligence – Nebula Dynamics",
+      },
+      {
+        name: "twitter:description",
+        content:
+          "Real-time mission logs and launch schedule updates from Nebula Dynamics—your uplink to the high frontier.",
+      },
+      { name: "twitter:image", content: BASE_URL + "/og/og-image.jpg" },
+    ];
+  },
+  privacyPolicy: () => {
+    return [
+      {
+        title: "Privacy Protocol – Nebula Dynamics | Secure Mission Data",
+      },
+      {
+        name: "description",
+        content:
+          "Our Privacy Protocol outlines how Nebula Dynamics protects your mission data, neural uplink telemetry, and personal dossier with quantum-resistant encryption.",
+      },
+      { property: "og:title", content: "Privacy Protocol – Nebula Dynamics" },
+      { property: "og:url", content: BASE_URL + "/privacy-policy" },
+      { name: "twitter:title", content: "Privacy Protocol – Nebula Dynamics" },
+    ];
+  },
+  disclaimer: () => {
+    return [
+      {
+        title: "Mission Disclaimer – Nebula Dynamics | Operational Boundaries",
+      },
+      {
+        name: "description",
+        content:
+          "Critical information regarding the operational boundaries, data accuracy, and technical limitations of the Nebula Dynamics mission hub.",
+      },
+      { property: "og:title", content: "Mission Disclaimer – Nebula Dynamics" },
+      { property: "og:url", content: BASE_URL + "/disclaimer" },
+      { name: "twitter:title", content: "Mission Disclaimer – Nebula Dynamics" },
+    ];
+  },
+  termsOfUse: () => {
+    return [
+      {
+        title: "Terms of Use – Nebula Dynamics | Orbital Access Protocols",
+      },
+      {
+        name: "description",
+        content:
+          "By accessing the Nebula Dynamics uplink, you agree to our orbital access protocols and mission conduct standards.",
+      },
+      { property: "og:title", content: "Terms of Use – Nebula Dynamics" },
+      { property: "og:url", content: BASE_URL + "/terms-of-use" },
+      { name: "twitter:title", content: "Terms of Use – Nebula Dynamics" },
+    ];
+  },
+  refundPolicy: () => {
+    return [
+      {
+        title: "Refund Protocol – Nebula Dynamics | Capital Stewardship",
+      },
+      {
+        name: "description",
+        content:
+          "Guidelines for mission funding adjustments, capital stewardship, and technical error resolution within the Nebula Dynamics ecosystem.",
+      },
+      { property: "og:title", content: "Refund Protocol – Nebula Dynamics" },
+      {
+        property: "og:url",
+        content: BASE_URL + "/refund-and-cancellation-policy",
+      },
+      { name: "twitter:title", content: "Refund Protocol – Nebula Dynamics" },
+    ];
+  },
+  updateDetail: (update: any) => {
+    const { attributes } = update;
+    return [
+      {
+        title: `${attributes.title} – Mission Intelligence | Nebula Dynamics`,
+      },
+      {
+        name: "description",
+        content:
+          attributes.excerpt ||
+          `Mission log entry regarding ${attributes.title}. Stay updated with the latest interstellar innovations and tactical reports from Nebula Dynamics Command.`,
+      },
+      {
+        property: "og:title",
+        content: `${attributes.title} – Nebula Dynamics`,
+      },
+      {
+        property: "og:description",
+        content:
+          attributes.excerpt ||
+          "Explore this detailed mission log from Nebula Dynamics Command.",
+      },
+      { property: "og:type", content: "article" },
+      {
+        property: "og:url",
+        content: BASE_URL + "/updates/" + attributes.slug,
+      },
+      {
+        property: "og:image",
+        content:
+          BASE_URL + attributes.featuredImage?.data?.attributes?.url ||
+          BASE_URL + "/og/og-image.jpg",
+      },
+      { name: "twitter:title", content: attributes.title },
+    ];
+  },
+  donate: () => {
+    return [
+      {
+        title: "Strategic Funding – Nebula Dynamics | Powering Interstellar Progress",
+      },
+      {
+        name: "description",
+        content:
+          "Invest in the future of space civilization. Your strategic funding accelerates Nebula Dynamics missions in orbital security, lunar mining, and planetary defense.",
+      },
+      { property: "og:title", content: "Strategic Funding – Nebula Dynamics" },
+      { property: "og:url", content: BASE_URL + "/mission-funding" },
+      { name: "twitter:title", content: "Strategic Funding – Nebula Dynamics" },
+    ];
+  },
+};

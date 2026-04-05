@@ -55,20 +55,20 @@ export default function ImpactStats({
       {animatedItems.length > 0 && (
         <div
           ref={containerRef}
-          className={`grid sm:grid-cols-2 lg:grid-cols-4 gap-4 text-center ${animate?.className || ""}`}
+          className={`grid sm:grid-cols-2 lg:grid-cols-4   text-center ${animate?.className || ""}`}
         >
           {animatedItems.map((item) => (
             <div
               key={item.id}
               className="flex flex-col items-center p-6 space-y-3"
             >
-              <span className="text-2xl size-12 flex items-center justify-center border border-primary bg-primary-dark/60 text-primary rounded-full">
+              <span className="text-2xl size-12 flex items-center justify-center border border-primary bg-accent-dark/20 text-accent">
                 {item.icon}
               </span>
 
-              <p className="text-4xl lg:text-5xl font-bold font-title text-black">
+              <p className="text-4xl lg:text-5xl font-bold font-title text-accent">
                 <span data-value={item.value}>0</span>
-                <span className="text-primary">{item.wrapper.r}</span>
+                <span className="text-white font-thin">{item.wrapper.r}</span>
               </p>
 
               <p className="text-sm font-semibold">{item.label}</p>
@@ -80,14 +80,14 @@ export default function ImpactStats({
 
       {staticItems.length > 0 && (
         <div
-          className={`grid sm:grid-cols-2 lg:grid-cols-4 gap-4 text-center mt-4 ${noAnimate?.className || ""}`}
+          className={`grid sm:grid-cols-2 lg:grid-cols-4   text-center mt-4 ${noAnimate?.className || ""}`}
         >
           {staticItems.map((item) => (
             <div
               key={item.id}
               className="flex flex-col items-center p-6 space-y-3"
             >
-              <span className="text-3xl size-16 flex items-center justify-center border border-accent bg-accent-dark text-accent rounded-full">
+              <span className="text-3xl size-16 flex items-center justify-center border border-accent bg-accent-dark text-accent">
                 {item.icon}
               </span>
 

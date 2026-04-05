@@ -9,12 +9,10 @@ type TProps = {
 export default function TestimonialCard({ data, className }: TProps) {
   return (
     <figure
-      className={`p-4 sm:h-full flex flex-col justify-between bs bg-light ${className || ""}`}
+      className={`p-4 sm:h-full flex flex-col justify-between bs bg-dark! ${className || ""}`}
       style={{ backgroundColor: data.color }}
     >
-      <blockquote className="text-base text-primary">
-        {data.message}
-      </blockquote>
+      <blockquote className="text-base">{data.message}</blockquote>
 
       <div className="flex gap-4 items-center mt-8">
         <LazyImage
@@ -23,8 +21,8 @@ export default function TestimonialCard({ data, className }: TProps) {
           className="size-14 object-cover"
         />
         <figcaption>
-          <p className="text-black font-medium">{data.name}</p>
-          <p className="text-xs">{data.role}</p>
+          <p className="font-medium">{data.name}</p>
+          <p className="text-xs opacity-75">{data.role}</p>
         </figcaption>
       </div>
     </figure>

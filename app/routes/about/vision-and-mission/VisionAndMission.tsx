@@ -6,38 +6,38 @@ import Container from "~/src/components/Container";
 const mission = [
   {
     id: "a1",
-    text: "Educate people about their constitutional and human rights.",
+    text: "Engineer the next generation of orbital infrastructure and quantum grids.",
   },
   {
     id: "a2",
-    text: "Empower communities to raise their voices against injustice and inequality.",
+    text: "Protect planetary interests through the Aegis global defense protocol.",
   },
   {
     id: "a3",
-    text: "Advocate for policy changes that protect civil and social rights.",
+    text: "Establish sustainable modular habitats for long-term human presence in space.",
   },
   {
     id: "a4",
-    text: "Support women, youth, and vulnerable groups through community-driven programs.",
+    text: "Lead the development of deep space logistics and resource recovery networks.",
   },
   {
     id: "a5",
-    text: "Collaborate with local institutions, legal experts, and volunteers to promote sustainable social impact.",
+    text: "Collaborate with international agencies and pioneers to ensure safe cosmic expansion.",
   },
 ];
 
 export default function VisionAndMission() {
   return (
-    <div className="bg-light">
-      <Container className="">
-        <div className="grid lg:grid-cols-2 lg:gap-8 items-center">
-          <div className="size-full aspect-square border-16 border-white max-w-[600px] lg:max-w-none">
+    <div className="bg-primary py-16">
+      <Container>
+        <div className="grid lg:grid-cols-2 gap-8 items-center">
+          <div className="size-full aspect-square border-16 border-accent-dark bg-accent-dark backdrop-blur-3xl overflow-hidden max-w-[600px] lg:max-w-none shadow-2xl shadow-cyan-500/20">
             <LazyImage
-              src={"/images/hands-a2.webp"}
+              src={"/images/nebula/gallery-1.png"}
               alt={
-                "Silhouettes of people raising their hands towards the sky, symbolizing hope and equality"
+                "A futuristic rendering of humanity's expansion into the stars."
               }
-              className="size-full object-cover rotate-y-180"
+              className="size-full object-cover"
             />
           </div>
           <div className="mt-8 sm:mt-16 lg:mt-0 space-y-8">
@@ -48,15 +48,15 @@ export default function VisionAndMission() {
               desc={{
                 content: (
                   <>
-                    <p>
-                      To build a just, inclusive, and compassionate society
-                      where human rights are respected, protected, and fulfilled
-                      for all.
+                    <p className="text-light/70 text-lg">
+                      To build a secure, multi-planetary, and advanced human
+                      civilization where every frontier is explored with
+                      precision and responsibility.
                     </p>
-                    <p>
-                      Our vision reflects our unwavering belief that faith in
-                      humanity is the foundation of a peaceful and equitable
-                      world.
+                    <p className="text-light/70 text-lg">
+                      Our vision reflects our unwavering belief that innovation
+                      and curiosity are the foundation of a prosperous and
+                      united species.
                     </p>
                   </>
                 ),
@@ -64,16 +64,15 @@ export default function VisionAndMission() {
               align="l"
               className="mx-0!"
             />
-            <p className="italic font-semibold font-title max-w-xl">
-              We envision communities where every individual — especially the
-              marginalized and voiceless — can live without fear,
-              discrimination, or injustice.
+            <p className="italic font-title text-accent-dark text-xl max-w-xl">
+              We envision a future where every individual can look at the stars
+              not as a dream, but as a destination.
             </p>
           </div>
         </div>
       </Container>
-      <Container>
-        <div className="grid lg:grid-cols-2 lg:gap-8 items-center">
+      <Container className="">
+        <div className="grid lg:grid-cols-2 gap-8 items-center">
           <div className="mt-8 sm:mt-16 lg:mt-0 space-y-8 order-1 lg:order-0">
             <SectionHeader
               title={{
@@ -81,9 +80,10 @@ export default function VisionAndMission() {
               }}
               desc={{
                 content: (
-                  <p>
-                    To defend civil liberties, empower individuals, and promote
-                    equality through awareness, education, and advocacy.
+                  <p className="text-light/70 text-lg">
+                    To architect the technological backbone of human expansion,
+                    secure our orbital pathways, and empower exploration through
+                    advanced engineering and quantum discovery.
                   </p>
                 ),
               }}
@@ -91,23 +91,25 @@ export default function VisionAndMission() {
               className="mx-0!"
             />
             <div className="space-y-4">
-              <h3 className="font-semibold font-title">
+              <h3 className="font-black text-white/40 uppercase text-xs tracking-widest italic">
                 Through our mission, we strive to:
               </h3>
-              <ul className="[&_li]:p-4 [&_li]:bg-white space-y-1">
+              <ul className="space-y-1">
                 {mission.map((item) => (
-                  <ListCard_v2 key={item.id} data={item} />
+                  <ListCard_v2
+                    key={item.id}
+                    data={item}
+                    className="bg-white/5 border border-white/5 py-4! text-white/80"
+                  />
                 ))}
               </ul>
             </div>
           </div>
-          <div className="size-full aspect-square border-16 border-white max-w-[600px] lg:max-w-none">
+          <div className="size-full aspect-square border-16 border-accent-dark bg-accent-dark backdrop-blur-3xl overflow-hidden max-w-[600px] lg:max-w-none shadow-2xl shadow-cyan-500/20">
             <LazyImage
-              src={"/images/hands.webp"}
-              alt={
-                "Group of diverse hands united together, representing teamwork and empowerment"
-              }
-              className="size-full object-cover rotate-y-180"
+              src={"/images/nebula/gallery-3.png"}
+              alt={"Nebula Mission Control and satellite monitoring."}
+              className="size-full object-cover"
             />
           </div>
         </div>

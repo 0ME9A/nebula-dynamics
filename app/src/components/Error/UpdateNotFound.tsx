@@ -30,7 +30,7 @@ export default function UpdateNotFound({
             {message}
           </p>
         </div>
-        <div className="flex flex-col sm:flex-row items-center gap-4">
+        <div className="flex flex-col sm:flex-row items-center  ">
           <ButtonLink to={"/updates"}>
             <IoArrowBackOutline className="group-hover:-translate-x-1 transition-transform" />
             Back to All Updates

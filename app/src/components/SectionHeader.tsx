@@ -46,7 +46,7 @@ export default function SectionHeader({
         </h3>
       )}
       <Tag
-        className={`text-3xl md:text-4xl lg:text-5xl text-primary font-light font-title ${
+        className={`text-3xl md:text-4xl lg:text-5xl text-accent font-light font-title ${
           title.className || ""
         }`}
       >

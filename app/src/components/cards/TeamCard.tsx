@@ -24,19 +24,19 @@ export default function TeamCard({ data, className }: TProps) {
         className="size-full object-cover transition-transform duration-500 group-hover:scale-105"
       />
 
-      <figcaption className="absolute space-y-4 left-0 w-full group-hover:bg-linear-to-b from-white/60 via-white/90 to-white p-4 transition-all duration-500 ease-in-out flex flex-col top-0 h-full">
+      <figcaption className="absolute space-y-4 left-0 w-full group-hover:bg-linear-to-b from-black/60 via-black/90 to-black p-4 transition-all duration-500 ease-in-out flex flex-col top-0 h-full">
         <div className="h-full duration-300 group-hover:h-[0%]" />
-        <div className="flex justify-between bg-white/90 p-4 group-hover:bg-transparent group-hover:p-0 duration-300">
+        <div className="flex justify-between bg-black/90 p-4 group-hover:bg-transparent group-hover:p-0 duration-300">
           <div className="space-y-2">
-            <h3 className="text-xl font-semibold text-black font-title">
+            <h3 className="text-xl font-semibold text-accent font-title">
               {data.name}
             </h3>
-            <p className="text-sm text-accent">{data.role}</p>
+            <p className="text-sm text-accent-dark">{data.role}</p>
           </div>
         </div>
         <div className="transition-all h-0 overflow-hidden group-hover:h-full group-hover:overflow-auto opacity-0 group-hover:opacity-100">
           <p>{data.about}</p>
-          <ul className="flex items-center gap-4 mt-4">
+          <ul className="flex items-center   mt-4">
             {data.follow.map((item, i) => (
               <li key={i}>
                 <a

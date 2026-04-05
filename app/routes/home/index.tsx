@@ -20,36 +20,42 @@ export default function index() {
         <Hero />
       </div>
       <FocusArea />
-      <div className="bg-accent/10">
+      <div className="bg-accent/20">
         <About />
       </div>
       <Updates />
       <div>
         <GetInvolved
           highlight={{
-            text: "Be a part of our mission — together, we can build a fair and equal society.",
+            text: "Join the next frontier of human expansion — together, we can secure the high frontier.",
             link: {
-              href: "/donate",
-              label: "Donate Now",
+              href: "/collaboration",
+              label: "Collaborate",
             },
           }}
-          title={"Get Involved"}
+          title={"Vector Collaboration"}
           desc={
-            "Join Hands of Faith Foundation in making a real difference. Whether you volunteer, collaborate, or support our causes, your contribution helps us bring lasting social change."
+            "Join Nebula Dynamics in pioneering the future of space. Whether you lead a venture, join our crew, or partner with our subsidiaries, your contribution drives interstellar progress."
           }
         >
-          <ul className="text-light text-sm space-y-1 list-disc pl-4">
-            <li>Volunteer with our campaigns</li>
-            <li>Partner with us through CSR initiatives</li>
-            <li>Support our mission through donations</li>
-            <li>Apply for internship opportunities</li>
+          <ul className="text-light text-sm space-y-2 list-disc pl-4 opacity-70">
+            <li>Launch new ventures in orbital infrastructure</li>
+            <li>Partner through strategic aerospace initiatives</li>
+            <li>Contribute to galactic compliance and ethics</li>
+            <li>Enroll in our elite cadet internship program</li>
           </ul>
 
-          <hr className="border-white opacity-50" />
+          <hr className="border-white/10" />
 
           <div className="flex flex-wrap gap-4">
-            <ButtonLink to={"/get-involved/volunteer"}>Volunteer</ButtonLink>
-            <ButtonLink to={"/get-involved/partner-with-us"}>
+            <ButtonLink to={"/collaboration/ventures"} color="accent">
+              Join Crew
+            </ButtonLink>
+            <ButtonLink
+              to={"/collaboration/subsidiaries"}
+              variant="outline"
+              color="accent"
+            >
               Partner with Us
             </ButtonLink>
           </div>

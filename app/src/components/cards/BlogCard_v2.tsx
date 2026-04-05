@@ -38,14 +38,14 @@ export default function BlogCard_v2({ data, linkLabel, className }: TProps) {
           </div>
         </div>
 
-        <h3 className="text-lg font-title font-semibold text-dark">
+        <h3 className="text-lg font-title font-semibold text-accent">
           {data.title}
         </h3>
 
         <p className="line-clamp-3 text-sm">{data.excerpt}</p>
       </div>
 
-      <ButtonLink to={`/updates/${data.slug}`}>
+      <ButtonLink to={`/updates/${data.slug}`} variant="outline" color="accent">
         {linkLabel || "Learn More"}
       </ButtonLink>
     </article>

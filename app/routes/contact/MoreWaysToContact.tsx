@@ -4,16 +4,20 @@ import Container from "~/src/components/Container";
 
 export default function MoreWaysToContact() {
   return (
-    <Container className="space-y-16! pt-32! pb-24!">
+    <Container className="space-y-8!">
       <div className="space-y-4">
-        <h3 className="font-black text-4xl md:text-6xl uppercase tracking-tighter italic text-white leading-none">
-          Alternative <span className="text-accent underline decoration-accent/20 underline-offset-8">Uplink</span> Methods
+        <h3 className="text-4xl md:text-3xl italic text-white">
+          Alternative{" "}
+          <span className="text-accent underline decoration-accent/20 underline-offset-8">
+            Uplink
+          </span>{" "}
+          Methods
         </h3>
-        <p className="text-light/50 font-black uppercase tracking-[0.4em] text-xs">
+        <p className="uppercase text-xs text-light/75">
           SECURE SECTOR-SPECIFIC COMMUNICATION CHANNELS
         </p>
       </div>
-      <div className="grid md:grid-cols-2 gap-8 mt-12">
+      <div className="grid lg:grid-cols-2 gap-8">
         <ContactCard
           data={{
             title: "Command Operations",
@@ -21,7 +25,7 @@ export default function MoreWaysToContact() {
             contactVia: companyInfo.email.primary,
           }}
           type={"mail"}
-          className="p-12 bg-white/5 border border-white/10 rounded-[2.5rem] hover:border-accent hover:shadow-[0_0_30px_rgba(6,182,212,0.1)] transition-all backdrop-blur-3xl group"
+          className="border border-accent/40 p-8"
         />
         <ContactCard
           data={{
@@ -30,7 +34,7 @@ export default function MoreWaysToContact() {
             contactVia: companyInfo.email.volunteer,
           }}
           type={"mail"}
-          className="p-12 bg-white/5 border border-white/10 rounded-[2.5rem] hover:border-accent hover:shadow-[0_0_30px_rgba(6,182,212,0.1)] transition-all backdrop-blur-3xl group"
+          className="border border-accent/40 p-8"
         />
         <ContactCard
           data={{
@@ -39,7 +43,7 @@ export default function MoreWaysToContact() {
             contactVia: companyInfo.email.partner,
           }}
           type={"mail"}
-          className="p-12 bg-white/5 border border-white/10 rounded-[2.5rem] hover:border-accent hover:shadow-[0_0_30px_rgba(6,182,212,0.1)] transition-all backdrop-blur-3xl group"
+          className="border border-accent/40 p-8"
         />
         <ContactCard
           data={{
@@ -48,7 +52,7 @@ export default function MoreWaysToContact() {
             contactVia: companyInfo.email.donate,
           }}
           type={"mail"}
-          className="p-12 bg-white/5 border border-white/10 rounded-[2.5rem] hover:border-accent hover:shadow-[0_0_30px_rgba(6,182,212,0.1)] transition-all backdrop-blur-3xl group"
+          className="border border-accent/40 p-8"
         />
       </div>
     </Container>

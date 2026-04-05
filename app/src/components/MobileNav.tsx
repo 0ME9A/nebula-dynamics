@@ -3,6 +3,7 @@ import { Link, useLocation } from "react-router";
 import { useEffect, useRef } from "react";
 import { getSMI } from "~/src/utils";
 import ButtonLink from "./Extended/ButtonLink";
+import LazyImage from "./Extended/LazyImage";
 import ImageCard from "./cards/ImageCard";
 import Container from "./Container";
 
@@ -30,7 +31,7 @@ export default function MobileMenu({ isMenu, setIsMenu }: TProps) {
       {isMenu && (
         <div
           onClick={() => setIsMenu(false)}
-          className="fixed inset-0 bg-black/40 backdrop-blur-sm z-20 md:hidden transition-opacity duration-300"
+          className="fixed inset-0 bg-black/40 backdrop-blur-sm z-30 lg:hidden transition-opacity duration-300"
         ></div>
       )}
 
@@ -43,18 +44,18 @@ export default function MobileMenu({ isMenu, setIsMenu }: TProps) {
         aria-label="Mobile Navigation Menu"
         className={`
           fixed left-0 top-0 w-full bg-[#050B15]/95 border-b-8 border-accent
-          backdrop-blur-2xl md:hidden z-20 px-4 pt-32! pb-12 flex flex-col 
+          backdrop-blur-2xl lg:hidden z-30 px-4 pt-32! pb-12 flex flex-col 
           justify-between h-fit transition-all duration-500 max-h-dvh overflow-auto
           ${isMenu ? "translate-y-0 opacity-100" : "-translate-y-full opacity-0"}
         `}
       >
         <div className="absolute top-0 left-0 w-full h-1 bg-linear-to-r from-transparent via-accent to-transparent"></div>
         
-        <nav aria-label="Mobile Navigation" className="space-y-6 w-full">
+        <nav aria-label="Mobile Navigation" className="space-y-4 w-full pt-10">
           <Link
             to="/"
             onClick={() => setIsMenu(false)}
-            className={`block text-2xl font-black uppercase tracking-tighter duration-300 hover:text-accent 
+            className={`block text-xl uppercase tracking-tighter duration-300 hover:text-accent 
             ${path.pathname === "/" ? "text-accent" : "text-white"}`}
           >
             Missions
@@ -65,7 +66,7 @@ export default function MobileMenu({ isMenu, setIsMenu }: TProps) {
               key={item.id}
               to={item.href}
               onClick={() => setIsMenu(false)}
-              className={`block text-2xl font-black uppercase tracking-tighter duration-300 hover:text-accent 
+              className={`block text-xl uppercase tracking-tighter duration-300 hover:text-accent 
               ${path.pathname.startsWith(item.href) ? "text-accent" : "text-white/70"}`}
             >
               {item.label}
@@ -74,22 +75,21 @@ export default function MobileMenu({ isMenu, setIsMenu }: TProps) {
         </nav>
 
         <div className="mt-12">
-          <div className="p-px bg-linear-to-br from-white/20 to-transparent rounded-2xl overflow-hidden">
-            <div className="bg-[#0A1221] p-6 rounded-[calc(1rem-1px)]">
+          <div className="p-px bg-linear-to-br from-white/20 to-transparent overflow-hidden">
+            <div className="bg-[#0A1221] p-6">
+              <div className="size-12 mb-4">
+                <LazyImage
+                  src="/logos/logo.png"
+                  alt="Nebula Dynamics Logo"
+                  className="size-full object-contain filter brightness-110"
+                />
+              </div>
               <h3 className="text-xl font-black tracking-tighter text-white uppercase italic mb-2">
                 Nebula <span className="text-accent">Dynamics</span>
               </h3>
               <p className="text-sm text-light/50 font-medium mb-6">
                 Engineering the Future of Human Expansion.
               </p>
-              <ButtonLink
-                to="/donate"
-                onClick={() => setIsMenu(false)}
-                className="w-full text-center py-4! text-xs font-bold uppercase tracking-widest"
-                variant="fill"
-              >
-                Invest in Mission
-              </ButtonLink>
             </div>
           </div>
         </div>

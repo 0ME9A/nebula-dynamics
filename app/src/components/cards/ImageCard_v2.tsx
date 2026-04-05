@@ -28,8 +28,10 @@ export default function ImageCard_v2({ data, children, className }: TProps) {
       )}
 
       <div className="space-y-2 mt-4">
-        <h3 className="text-lg font-semibold font-title">{data.title}</h3>
-        {data.desc && <p className="text-sm">{data.desc}</p>}
+        <h3 className="text-lg font-semibold font-title text-accent">
+          {data.title}
+        </h3>
+        {data.desc && <p className="text-sm text-accent-dark">{data.desc}</p>}
         {children && children}
       </div>
     </article>

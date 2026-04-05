@@ -31,7 +31,7 @@ export default function Team() {
       />
       <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
         {members.map((item) => (
-          <TeamCard key={item.id} data={item} className="bg-white/5 border border-white/5 rounded-2xl overflow-hidden hover:border-cyan-500/20 transition-all" />
+          <TeamCard key={item.id} data={item} className="bg-white/5 border border-white/5 overflow-hidden hover:border-cyan-500/20 transition-all" />
         ))}
       </div>
     </Container>

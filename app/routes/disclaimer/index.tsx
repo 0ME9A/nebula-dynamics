@@ -16,140 +16,162 @@ export default function Disclaimer() {
         className="py-0! sm:py-10! leading-relaxed [&_h2]:text-xl [&_h2]:sm:text-lg [&_h2]:mt-8 [&_h2]:font-semibold [&_p]:pl-5 [&_p]:py-2 [&_ul]:pl-9"
       >
         <div className="py-10">
-          <div className="[&_p]:pl-0!">
-            <h1 className="text-3xl md:text-5xl font-light font-title text-primary">
-              Disclaimer
+          <div>
+            <h1 className="text-3xl md:text-7xl font-black font-title text-white uppercase italic tracking-tighter">
+              Mission Disclaimer
             </h1>
-            <p className="text-sm my-4 w-fit px-1">
-              Last Updated: November 2025
+            <p className="text-sm my-4 w-fit bg-accent/10 border border-accent/20 text-accent uppercase px-4 py-2">
+              Last Updated: March 2026
             </p>
-            <h2 className="text-2xl! font-title pb-2 font-semibold">
-              General Information
+            <h2 className="text-2xl! font-title pb-2 font-black uppercase italic tracking-tighter text-white">
+              Operational Boundaries & Data Integrity
             </h2>
 
             <p>
-              The information provided on{" "}
-              <a href={`https://${companyInfo.website}`} className="underline">
+              The information provided on our mission hub (
+              <a
+                href={`https://${companyInfo.website}`}
+                className="underline text-accent"
+              >
                 {companyInfo.website}
-              </a>{" "}
-              is for general awareness and informational purposes only. While we
-              strive for accuracy and relevance, Hands Of Faith Foundation makes
-              no warranties about the completeness or reliability of any content
-              on this website.
+              </a>
+              ) is for general awareness and informational purposes only. While
+              we strive for absolute precision and orbital relevance,{" "}
+              <strong>Nebula Dynamics</strong> makes no warranties about the
+              completeness or reliability of any technical dossier on this
+              uplink.
             </p>
           </div>
 
           <section>
-            <h2>1. Non-Profit Nature</h2>
+            <h2 className="text-white! font-black uppercase italic tracking-tighter">
+              1. Agency Nature
+            </h2>
             <p>
-              Hands Of Faith Foundation is a registered non-profit organization
-              dedicated to human rights, social justice, and community
-              empowerment. All information shared on this site is intended for
-              awareness, education, and charitable purposes.
+              Nebula Dynamics is a leading SpaceTech agency dedicated to
+              satellite innovation, planetary defense, and cosmic empowerment.
+              All intelligence shared on this site is intended for awareness,
+              strategic education, and mission-critical purposes.
             </p>
             <p>
-              Nothing on this website constitutes professional legal, financial,
-              or medical advice. Visitors should seek independent guidance
-              before relying on any information shared here.
+              Nothing on this uplink constitutes professional legal, financial,
+              or interstellar navigation advice. Visitors should seek expert
+              guidance before relying on any tactical data shared here.
             </p>
           </section>
 
           <section>
-            <h2>2. Accuracy and Updates</h2>
+            <h2 className="text-white! font-black uppercase italic tracking-tighter">
+              2. Precision and Telemetry Updates
+            </h2>
             <p>
-              While we aim to keep our content updated, we do not guarantee
+              While we aim to keep our telemetry updated, we do not guarantee
               that:
             </p>
-            <ul className="list-disc space-y-2 opacity-90">
-              <li>All information is always current or free of errors.</li>
+            <ul className="list-disc space-y-2 opacity-90 pl-8">
               <li>
-                The website will be uninterrupted or technically flawless.
+                All intelligence is always current or free of orbital errors.
               </li>
-              <li>No omissions or inaccuracies will occur over time.</li>
+              <li>The uplink will be uninterrupted or technically flawless.</li>
+              <li>No omissions or data discrepancies will occur over time.</li>
             </ul>
             <p>
-              We reserve the right to update, change, or remove content without
-              prior notice.
+              We reserve the right to update, change, or terminate mission
+              content without prior notice.
             </p>
           </section>
 
           <section>
-            <h2>3. External Links Disclaimer</h2>
+            <h2 className="text-white! font-black uppercase italic tracking-tighter">
+              3. External Uplinks Disclaimer
+            </h2>
             <p>
-              Our website may contain links to third-party sites. Hands Of Faith
-              Foundation is <strong>not responsible</strong> for the content,
-              privacy practices, or reliability of external websites.
+              Our hub may contain links to third-party nodes. Nebula Dynamics is{" "}
+              <strong>not responsible</strong> for the content, privacy
+              protocols, or reliability of external hubs.
             </p>
             <p>
-              Inclusion of a link does not imply endorsement. Visitors are
-              encouraged to read the terms and privacy policies of external
-              sites before interacting with them.
+              Inclusion of an uplink does not imply endorsement. Cadets and
+              partners are encouraged to read the terms and privacy protocols of
+              external sites before interacting with them.
             </p>
           </section>
 
           <section>
-            <h2>4. Donations and Payments</h2>
+            <h2 className="text-white! font-black uppercase italic tracking-tighter">
+              4. Mission Funding and Capital Allocation
+            </h2>
             <p>
-              Donations made on our website are processed via secure, authorized
-              third-party payment gateways such as Razorpay and Stripe.
+              Capital allocations made on our hub are processed via secure,
+              authorized third-party gateways such as Razorpay and Stripe.
             </p>
-            <ul className="list-disc space-y-2 opacity-90">
-              <li>We do not store any card, UPI, or bank information.</li>
+            <ul className="list-disc space-y-2 opacity-90 pl-8">
+              <li>We do not store any credit, UPI, or banking telemetry.</li>
               <li>
-                Payment-related issues are subject to the terms of the
-                respective payment provider.
+                Funding-related issues are subject to the terms of the
+                respective payment gateway.
               </li>
               <li>
                 We are not liable for delays, failures, or errors caused by
-                external payment services.
+                external financial nodes.
               </li>
             </ul>
           </section>
 
           <section>
-            <h2>5. Limitation of Liability</h2>
+            <h2 className="text-white! font-black uppercase italic tracking-tighter">
+              5. Limitation of Liability
+            </h2>
             <p>
-              Hands Of Faith Foundation, its employees, or partners shall not be
-              liable for:
+              Nebula Dynamics, its mission commanders, or alliance partners
+              shall not be liable for:
             </p>
-            <ul className="list-disc space-y-2 opacity-90">
-              <li>Any direct or indirect damages arising from website use.</li>
-              <li>Losses resulting from reliance on website content.</li>
-              <li>Temporary unavailability or technical interruptions.</li>
+            <ul className="list-disc space-y-2 opacity-90 pl-8">
+              <li>Any direct or indirect damages arising from hub access.</li>
+              <li>Losses resulting from reliance on tactical intelligence.</li>
+              <li>Temporary unavailability or orbital interruptions.</li>
             </ul>
-            <p>Use of this website is entirely at your own risk.</p>
+            <p>Use of this uplink is entirely at your own risk.</p>
           </section>
 
           <section>
-            <h2>6. Intellectual Property</h2>
+            <h2 className="text-white! font-black uppercase italic tracking-tighter">
+              6. Intellectual Property & Galactic Rights
+            </h2>
             <p>
-              Unless otherwise noted, all content — including text, images,
-              graphics, and logos — belongs to Hands Of Faith Foundation.
-              Unauthorized use, distribution, or reproduction is prohibited.
+              Unless otherwise noted, all content—including technical specs,
+              imagery, and Logos—belongs to Nebula Dynamics. Unauthorized use,
+              distribution, or reproduction of agency assets is prohibited.
             </p>
           </section>
 
           <section>
-            <h2>7. No Warranties</h2>
-            <p>This website is provided “as is” without any warranties.</p>
-            <ul className="list-disc space-y-2 opacity-90">
-              <li>No guarantee of accuracy, reliability, or completeness.</li>
-              <li>No promise of availability or uninterrupted service.</li>
-              <li>No assurance of non-infringement of third-party rights.</li>
+            <h2 className="text-white! font-black uppercase italic tracking-tighter">
+              7. No Warranties
+            </h2>
+            <p>This hub is provided “as is” without any warranties.</p>
+            <ul className="list-disc space-y-2 opacity-90 pl-8">
+              <li>No guarantee of precision, reliability, or completeness.</li>
+              <li>No promise of 100% availability or uninterrupted uplink.</li>
+              <li>No assurance of non-infringement of orbital rights.</li>
             </ul>
           </section>
 
           <section>
-            <h2>8. Policy Modifications</h2>
+            <h2 className="text-white! font-black uppercase italic tracking-tighter">
+              8. Protocol Modifications
+            </h2>
             <p>
               This Disclaimer may be updated at any time without prior notice.
-              Any changes will take effect immediately upon posting. Visitors
-              are encouraged to review this page periodically.
+              Any changes will take effect immediately upon posting to the
+              uplink.
             </p>
           </section>
 
-          <section>
-            <h2>9. Contact Us</h2>
+          <section className="space-y-4 pt-12">
+            <h2 className="text-white! font-black uppercase italic tracking-tighter underline underline-offset-8 decoration-accent/20">
+              9. Contact Command
+            </h2>
             <LegalContactInfo mVariants={"legal"} />
           </section>
         </div>

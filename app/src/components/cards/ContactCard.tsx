@@ -17,7 +17,7 @@ export default function ContactCard({ data, type, className }: TProps) {
     <div className={`flex gap-4 ${className}`}>
       <span
         aria-hidden="true"
-        className="size-8 border border-black/20 flex items-center justify-center shrink-0"
+        className="size-8 border border-accent-dark flex items-center justify-center shrink-0"
       >
         {type === "mail" && <SiGmail />}
         {type === "tel" && <FaPhoneAlt />}

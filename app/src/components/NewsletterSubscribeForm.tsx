@@ -44,7 +44,7 @@ const NewsletterSubscribeForm = () => {
       </h3>
       <form
         onSubmit={handleSubmit}
-        className={`border p-2 border-light/20 [&_input]:placeholder-surface/80 [&_input]:w-full [&_input]:focus:outline-none flex items-center justify-between mt-4`}
+        className={`border p-2 border-accent/20 [&_input]:placeholder-white/40 [&_input]:w-full [&_input]:focus:outline-none flex items-center justify-between mt-4`}
       >
         <input
           type="text"

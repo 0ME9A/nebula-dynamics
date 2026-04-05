@@ -10,13 +10,13 @@
     "Outfit", "Inter", ui-sans-serif, system-ui, sans-serif,
     "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
 
-  --color-primary: #0f172a;
-  --color-primary-dark: #020617;
-  --color-accent: #38bdf8;
-  --color-accent-dark: #0ea5e9;
+  --color-primary: #020617;
+  --color-primary-dark: #000000;
+  --color-accent: #22d3ee;
+  --color-accent-dark: #0891b2;
   --color-dark: #020617;
   --color-light: #f8fafc;
-  --color-surface: #1e293b;
+  --color-surface: #0f172a;
 }
 
 /* @custom-variant dark (&:where(.dark, .dark *)); */
@@ -32,6 +32,10 @@ body {
   }
 
   .bs {
-    @apply shadow-xl duration-300 shadow-transparent hover:shadow-cyan-500/10 border border-white/5 hover:border-cyan-500/20 bg-white/5 backdrop-blur-sm;
+    @apply shadow-xl duration-300 shadow-transparent hover:shadow-accent/10 border border-accent/10 hover:border-accent/20 bg-accent-dark backdrop-blur-sm;
   }
+}
+
+* {
+  border-radius: 0 !important;
 }

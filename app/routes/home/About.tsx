@@ -1,8 +1,8 @@
+import ButtonLink from "~/src/components/Extended/ButtonLink";
 import LazyImage from "~/src/components/Extended/LazyImage";
 import SectionHeader from "~/src/components/SectionHeader";
 import ImageCard from "~/src/components/cards/ImageCard";
 import Container from "~/src/components/Container";
-import ButtonLink from "~/src/components/Extended/ButtonLink";
 
 const data = [
   {
@@ -28,12 +28,12 @@ const data = [
 export default function About() {
   return (
     <Container>
-      <div className="grid lg:grid-cols-2 lg:gap-16 items-center">
-        <div className="size-full aspect-square border-8 border-white/5 bg-white/5 backdrop-blur-md rounded-2xl overflow-hidden max-w-[600px] lg:max-w-none shadow-2xl shadow-cyan-500/10">
+      <div className="grid lg:grid-cols-2 gap-8 items-center">
+        <div className="size-full aspect-square bg-accent-dark border-16 border-accent-dark overflow-hidden max-w-[600px] lg:max-w-none shadow-2xl shadow-cyan-500/10">
           <LazyImage
             src={"/images/nebula/about.png"}
             alt={"Nebula Mission Control"}
-            className="size-full object-cover scale-110"
+            className="size-full object-cover hover:scale-110"
           />
         </div>
         <div className="mt-8 sm:mt-16 lg:mt-0 space-y-8">
@@ -43,14 +43,14 @@ export default function About() {
             }}
             desc={{
               content: (
-                <div className="text-light/70">
-                  <p>
+                <div>
+                  <p className="opacity-75">
                     Founded with the vision to establish a sustainable
                     multi-planetary presence, Nebula Dynamics works to
-                    strengthen the infrastructure of the high frontier.
-                    Our missions aim to protect our home planet, empower
-                    global connectivity, and architect the future of human
-                    life among the stars.
+                    strengthen the infrastructure of the high frontier. Our
+                    missions aim to protect our home planet, empower global
+                    connectivity, and architect the future of human life among
+                    the stars.
                   </p>
                 </div>
               ),
@@ -60,10 +60,12 @@ export default function About() {
           />
           <div className="space-y-4">
             {data.map((item) => (
-              <ImageCard key={item.id} data={item} className="bg-white/5 border border-white/5 hover:border-cyan-500/20 transition-colors" />
+              <ImageCard key={item.id} data={item} />
             ))}
           </div>
-          <ButtonLink to={"/about"}>Explore Our Origin</ButtonLink>
+          <ButtonLink to={"/about"} variant="outline">
+            Explore Our Origin
+          </ButtonLink>
         </div>
       </div>
     </Container>

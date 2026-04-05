@@ -12,7 +12,7 @@ export default function ImpactCard({ data, className }: TProps) {
       aria-label={data.label}
     >
       <span
-        className="text-5xl inline-block mx-auto absolute bottom-0 right-0 origin-bottom-right scale-500 opacity-3 text-dark"
+        className="text-5xl inline-block mx-auto absolute bottom-0 right-0 origin-bottom-right scale-500 opacity-3 text-light"
         aria-hidden="true"
         role="presentation"
       >
@@ -21,7 +21,7 @@ export default function ImpactCard({ data, className }: TProps) {
 
       <p className="text-5xl font-title">
         {data.wrapper.l && <span>{data.wrapper.l}</span>}
-        <strong className="font-bold text-primary" aria-label={data.label}>
+        <strong className="font-bold text-light" aria-label={data.label}>
           <data value={data.value}>{data.value}</data>
         </strong>
         {data.wrapper.r && (
@@ -34,8 +34,8 @@ export default function ImpactCard({ data, className }: TProps) {
         className="border-black/10 w-full h-16 sm:h-32 border-0 border-b"
       />
 
-      <h3 className="text-lg font-title text-primary">{data.label}</h3>
-      <p className="leading-relaxed">{data.desc}</p>
+      <h3 className="font-title text-accent text-xl">{data.label}</h3>
+      <p className="leading-relaxed text-sm">{data.desc}</p>
     </article>
   );
 }

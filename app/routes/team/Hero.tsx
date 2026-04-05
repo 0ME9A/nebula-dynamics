@@ -6,51 +6,43 @@ import Container from "~/src/components/Container";
 
 export default function Hero() {
   return (
-    <div className="bg-[#050B15] relative overflow-hidden">
-      <div className="absolute top-0 left-0 w-full h-px bg-linear-to-r from-transparent via-accent/50 to-transparent"></div>
-      <Container className="relative grid lg:grid-cols-2 gap-8 items-center py-32! lg:py-48! z-10">
+    <div>
+      <Container className="relative grid lg:grid-cols-2 gap-8 items-center">
         <SectionHeader
           title={{
             content: "The Architects of the Next Frontier",
-            className: "text-5xl md:text-7xl font-black uppercase tracking-tighter italic text-white",
           }}
           desc={{
             content: (
-              <div className="text-light/70 max-w-2xl mt-6">
-                <p className="text-xl">
-                  At Nebula Dynamics, our strength lies in our crew — elite 
-                  engineers, visionary commanders, and dedicated mission 
-                  specialists. We are united by a single goal: making human 
+              <div>
+                <p>
+                  At Nebula Dynamics, our strength lies in our crew — elite
+                  engineers, visionary commanders, and dedicated mission
+                  specialists. We are united by a single goal: making human
                   expansion a permanent and secure reality.
                 </p>
+
                 <div className="flex items-center flex-wrap gap-4 mt-8">
-                  <ButtonLink
-                    to={"#crew-manifest"}
-                    className="px-8! py-4! text-xs font-black uppercase tracking-[0.2em] bg-accent text-white rounded-lg shadow-2xl shadow-cyan-500/20"
-                  >
-                    View Manifest
-                  </ButtonLink>
+                  {" "}
+                  <ButtonLink to={"#crew-manifest"}>View Manifest</ButtonLink>
                 </div>
               </div>
             ),
           }}
           as={"h1"}
           align="l"
-          className="mx-0!"
+          className="relative mx-0!"
         />
-        <blockquote className="max-w-[400px] lg:max-w-[300px] lg:self-center lg:justify-self-end font-black font-title italic text-accent text-3xl border-r-4 border-accent pr-8 text-right">
+        <blockquote className="max-w-[350px] lg:max-w-[250px] lg:self-center lg:justify-self-end font-semibold font-title italic text-accent">
           "Space is not a void to be feared, but a canvas to be built upon."
         </blockquote>
       </Container>
-      <div className="relative h-[400px] w-full overflow-hidden border-t border-white/5 shadow-2xl shadow-cyan-500/10">
-        <div className="absolute inset-0 bg-accent/10 mix-blend-overlay z-10"></div>
-        <LazyImage
-          src={"/images/nebula/about.png"}
-          alt={"Nebula Command Center and Fleet Operations"}
-          className="size-full object-cover grayscale opacity-50 contrast-125 hover:grayscale-0 hover:opacity-100 transition-all duration-1000"
-        />
-      </div>
-      <MovingKeywords className="bg-white/5! text-accent! border-y border-white/5 py-4!" />
+      <LazyImage
+        src={"/images/nebula/about.png"}
+        alt={"Nebula Command Center and Fleet Operations"}
+        className="h-[400px] w-full object-cover border-t-8 border-accent shadow-2xl shadow-cyan-500/10"
+      />
+      <MovingKeywords className="bg-accent/10! text-accent!" />
     </div>
   );
 }

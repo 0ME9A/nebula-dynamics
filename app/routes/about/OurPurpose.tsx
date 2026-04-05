@@ -4,7 +4,6 @@ import IconCard_v2 from "~/src/components/cards/IconCard_v2";
 import SectionHeader from "~/src/components/SectionHeader";
 import ImageCard from "~/src/components/cards/ImageCard";
 import Container from "~/src/components/Container";
-import Divider from "~/src/components/Divider";
 
 export const data = [
   {
@@ -36,19 +35,19 @@ export const data = [
 export default function OurPurpose() {
   return (
     <Container>
-      <div className="grid md:grid-cols-2 gap-4 md:gap-8 items-center">
+      <div className="grid lg:grid-cols-2 gap-8 items-center">
         <SectionHeader
           title={{
             content: "Mission Objectives",
           }}
           desc={{
             content: (
-              <div className="text-light/70">
-                <p>
+              <div>
+                <p className="opacity-75">
                   Our mission is not limited to innovation — it is about
                   preservation and expansion. We work closely with planetary
-                  agencies and research institutions to ensure that every
-                  launch serves the security and future of all mankind.
+                  agencies and research institutions to ensure that every launch
+                  serves the security and future of all mankind.
                 </p>
               </div>
             ),
@@ -58,18 +57,21 @@ export default function OurPurpose() {
         />
 
         <blockquote className="font-title md:text-2xl xl:text-3xl italic md:p-8 lg:p-16 xl:px-32 text-accent">
-          "To expand the horizons of humanity and secure our place among the stars."
+          "To expand the horizons of humanity and secure our place among the
+          stars."
         </blockquote>
       </div>
 
-      <div className="grid grid-cols-2 gap-4 md:gap-8">
+      <div className="grid grid-cols-2 gap-8">
         {data.map((item) => (
-          <IconCard_v2 key={item.id} data={item} className="bg-white/5 border border-white/5 group" />
+          <IconCard_v2
+            key={item.id}
+            data={item}
+            className="bg-white/5 border border-white/5 group"
+          />
         ))}
       </div>
-
-      <Divider className="px-0! border-white/5" />
-      <div className="grid md:grid-cols-2 gap-4 md:gap-8">
+      <div className="grid md:grid-cols-2 gap-8 mt-8">
         <ImageCard
           data={{
             title: "Galactic Vision",
@@ -79,7 +81,6 @@ export default function OurPurpose() {
               alt: "Galactic Vision",
             },
           }}
-          className="bg-white/5 border border-white/5"
         />
         <ImageCard
           data={{
@@ -90,7 +91,6 @@ export default function OurPurpose() {
               alt: "Orbital Mission",
             },
           }}
-          className="bg-white/5 border border-white/5"
         />
       </div>
     </Container>

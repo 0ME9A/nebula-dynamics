@@ -31,7 +31,7 @@ export default function EventCard({ data, className, children }: TProps) {
           <figcaption className="sr-only">{data.title}</figcaption>
         </figure>
         <div className="space-y-2 mt-4">
-          <div className="text-xs font-medium text-gray-500 flex items-center gap-4">
+          <div className="text-xs font-medium flex items-center gap-x-4 gap-y-2 flex-wrap">
             <p className="flex items-center gap-1">
               <MdLocationOn className="shrink-0 text-accent" />
               {data.location}
@@ -41,7 +41,7 @@ export default function EventCard({ data, className, children }: TProps) {
               {data.date}
             </p>
           </div>
-          <h3 className="font-title font-bold text-dark group-hover:text-primary transition-colors">
+          <h3 className="font-title font-bold group-hover:text-accent transition-colors">
             {data.title}
           </h3>
           <p className="text-sm text-gray-600 line-clamp-2">{data.desc}</p>

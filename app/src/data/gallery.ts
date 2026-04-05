@@ -57,4 +57,18 @@ export const galleryData: TGallery[] = [
       alt: "Satellite constellation deployment",
     },
   },
+  {
+    id: "a9",
+    img: {
+      src: "/images/nebula/gallery-5.png",
+      alt: "Kinetic impactor intercepting a deep space asteroid",
+    },
+  },
+  {
+    id: "a10",
+    img: {
+      src: "/images/nebula/gallery-6.png",
+      alt: "Interstellar jump gate under construction in orbit",
+    },
+  },
 ];

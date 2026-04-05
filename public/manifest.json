@@ -1,57 +1,57 @@
 {
   "$schema": "https://json.schemastore.org/web-manifest-combined.json",
-  "name": "Hands Of Faith Foundation – Empowering Humanity, Defending Rights",
-  "short_name": "HandsOfFaith",
-  "start_url": "https://handsoffaith.ngo",
+  "name": "Nebula Dynamics – Engineering the Future of Human Expansion",
+  "short_name": "NebulaDynamics",
+  "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#ffffff",
-  "theme_color": "#f59e0b",
-  "description": "Hands Of Faith Foundation is a human rights and social empowerment NGO working to promote legal awareness, women empowerment, youth leadership, and community development across India.",
+  "background_color": "#050B15",
+  "theme_color": "#06b6d4",
+  "description": "Nebula Dynamics is a global leader in space technology, specializing in satellite innovation, planetary defense, and sustainable space habitats.",
 
   "icons": [
     {
-      "src": "/logo/logo-16.png",
+      "src": "/logos/logo_16x16.png",
       "sizes": "16x16",
       "type": "image/png"
     },
     {
-      "src": "/logo/logo-32.png",
+      "src": "/logos/logo_32x32.png",
       "sizes": "32x32",
       "type": "image/png"
     },
     {
-      "src": "/logo/logo-48.png",
+      "src": "/logos/logo_48x48.png",
       "sizes": "48x48",
       "type": "image/png"
     },
     {
-      "src": "/logo/logo-72.png",
+      "src": "/logos/logo_72x72.png",
       "sizes": "72x72",
       "type": "image/png"
     },
     {
-      "src": "/logo/logo-96.png",
+      "src": "/logos/logo_96x96.png",
       "sizes": "96x96",
       "type": "image/png"
     },
     {
-      "src": "/logo/logo-144.png",
+      "src": "/logos/logo_144x144.png",
       "sizes": "144x144",
       "type": "image/png"
     },
     {
-      "src": "/logo/logo-168.png",
+      "src": "/logos/logo_168x168.png",
       "sizes": "168x168",
       "type": "image/png"
     },
     {
-      "src": "/logo/logo-192.png",
+      "src": "/logos/logo_192x192.png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "/logo/logo-512.png",
+      "src": "/logos/logo_512x512.png",
       "sizes": "512x512",
       "type": "image/png"
     }

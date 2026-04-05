@@ -9,7 +9,7 @@ export const blogUpdatesMeta: TBlogMeta[] = [
     author: "Nebula Mission Control",
     date: "October 2025",
     img: {
-      src: "/images/orbital-cleanup-a1.webp",
+      src: "/images/updates/orbital-cleanup-a1.webp",
       alt: "Autonomous Magnetar drones retrieving space debris in LEO",
     },
     slug: "orbital-cleanup-clearing-path-lunar-logistics-october-2025",
@@ -23,7 +23,7 @@ export const blogUpdatesMeta: TBlogMeta[] = [
     author: "Nebula Mission Control",
     date: "September 2025",
     img: {
-      src: "/images/quantum-uplink-a2.webp",
+      src: "/images/updates/quantum-uplink-a2.webp",
       alt: "Deep space quantum uplink visualization",
     },
     slug: "quantum-supremacy-first-stable-orbital-neural-uplink-september-2025",
@@ -37,7 +37,7 @@ export const blogUpdatesMeta: TBlogMeta[] = [
     author: "Nebula Mission Control",
     date: "August 2025",
     img: {
-      src: "/images/planetary-defense-a1.webp",
+      src: "/images/updates/planetary-defense-a1.webp",
       alt: "Planetary defense grid monitoring near-earth objects",
     },
     slug: "planetary-defense-neo-intercept-simulation-august-2025",
@@ -51,7 +51,7 @@ export const blogUpdatesMeta: TBlogMeta[] = [
     author: "Nebula Mission Control",
     date: "July 2025",
     img: {
-      src: "/images/lunar-habitats-a3.webp",
+      src: "/images/updates/lunar-habitats-a3.webp",
       alt: "Astra modular habitats on the lunar surface",
     },
     slug: "astra-habitats-first-permanent-lunar-modules-deployed-july-2025",
@@ -65,7 +65,7 @@ export const blogUpdatesMeta: TBlogMeta[] = [
     author: "Nebula Mission Control",
     date: "June 2025",
     img: {
-      src: "/images/lunar-mining-a1.webp",
+      src: "/images/updates/lunar-mining-a1.webp",
       alt: "Sustainable lunar mining operation concept",
     },
     slug: "sustainability-in-space-ethics-lunar-mining-june-2025",
@@ -82,7 +82,7 @@ export const upcomingEventsMeta: TEventMeta[] = [
     desc: "Deployment of the 'Ares-Link' satellite constellation to enable stable communications with the upcoming Mars mission.",
     slug: "mars-relay-launch-december-2025",
     img: {
-      src: "/images/mars-relay.webp",
+      src: "/images/updates/mars-relay.webp",
       alt: "Mars relay satellite launch",
     },
     status: "upcoming",
@@ -95,7 +95,7 @@ export const upcomingEventsMeta: TEventMeta[] = [
     desc: "A global gathering of zero-G architects to discuss the future of orbital cities and deep-space habitats.",
     slug: "celestial-architecture-summit-january-2026",
     img: {
-      src: "/images/architecture-summit.webp",
+      src: "/images/updates/architecture-summit.webp",
       alt: "Architectural rendering of an orbital city",
     },
     status: "upcoming",
@@ -108,7 +108,7 @@ export const upcomingEventsMeta: TEventMeta[] = [
     desc: "Honoring the first class of 2026 cadets as they transition from simulation to active mission duty.",
     slug: "cadet-graduation-february-2026",
     img: {
-      src: "/images/cadet-grad.webp",
+      src: "/images/updates/cadet-grad.webp",
       alt: "Aerospace cadets at graduation ceremony",
     },
     status: "upcoming",
@@ -121,7 +121,7 @@ export const upcomingEventsMeta: TEventMeta[] = [
     desc: "Final systems check and deployment of the autonomous Titan-V probe for atmospheric survey.",
     slug: "titan-probe-deployment-march-2026",
     img: {
-      src: "/images/titan-probe.webp",
+      src: "/images/updates/titan-probe.webp",
       alt: "Deep space probe deployment",
     },
     status: "upcoming",
@@ -138,7 +138,7 @@ export const ongoingProjectsMeta: TOngoingProjectsMeta[] = [
     status: "ongoing",
     location: "Global Sentinel Stations",
     img: {
-      src: "/images/planetary-shield.webp",
+      src: "/images/updates/planetary-shield.webp",
       alt: "Visualization of the global planetary shield grid",
     },
   },
@@ -151,7 +151,7 @@ export const ongoingProjectsMeta: TOngoingProjectsMeta[] = [
     status: "ongoing",
     location: "Orbital Hubs / Earth Downlinks",
     img: {
-      src: "/images/quantum-network.webp",
+      src: "/images/updates/quantum-network.webp",
       alt: "Quantum entanglement communication network",
     },
   },
@@ -164,7 +164,7 @@ export const ongoingProjectsMeta: TOngoingProjectsMeta[] = [
     status: "ongoing",
     location: "Shackleton Crater, Lunar South Pole",
     img: {
-      src: "/images/lunar-base.webp",
+      src: "/images/updates/lunar-base.webp",
       alt: "Internal view of a lunar habitation module",
     },
   },
@@ -177,7 +177,7 @@ export const ongoingProjectsMeta: TOngoingProjectsMeta[] = [
     status: "ongoing",
     location: "Multiple Training Facilities",
     img: {
-      src: "/images/cadet-fellowship.webp",
+      src: "/images/updates/cadet-fellowship.webp",
       alt: "Cadets training in gravity-simulation chambers",
     },
   },
@@ -208,7 +208,7 @@ export const fullUpdates: TBlog[] = [
       featuredImage: {
         data: {
           attributes: {
-            url: "/images/orbital-cleanup-a1.webp",
+            url: "/images/updates/orbital-cleanup-a1.webp",
             alternativeText: "Magnetar drones clearing debris in orbit",
           },
         },
@@ -246,7 +246,7 @@ export const fullUpdates: TBlog[] = [
       featuredImage: {
         data: {
           attributes: {
-            url: "/images/quantum-uplink-a2.webp",
+            url: "/images/updates/quantum-uplink-a2.webp",
             alternativeText: "Quantum communication network visualization",
           },
         },
